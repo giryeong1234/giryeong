@@ -42,10 +42,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
   <script>
     (function () {
       try {
@@ -58,13 +58,13 @@
 </head>
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Giryeong Park home">
         <span class="brand-mark" aria-hidden="true">GP</span>
-        <span class="brand-text">Giryeong Park</span>
+        <span class="brand-text" data-i18n="brand.text">Giryeong Park</span>
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
@@ -140,7 +140,7 @@
             <span data-i18n="hero.status">Nutrition Science &middot; Monash University</span>
           </p>
 
-          <h1 class="hero-title">
+          <h1 class="hero-title" data-i18n="hero.title">
             Giryeong <span class="hero-nickname">(Daniel)</span> Park
           </h1>
 
@@ -149,7 +149,7 @@
             <span class="meta-sep" aria-hidden="true">/</span>
             <span data-i18n="hero.location">Melbourne, Australia</span>
             <span class="meta-sep" aria-hidden="true">/</span>
-            <span>He/Him</span>
+            <span data-i18n="hero.pronouns">He/Him</span>
           </p>
 
           <p class="hero-lead" data-i18n="hero.lead">
@@ -180,6 +180,7 @@
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-ghost"
+              data-i18n="hero.github"
             >
               GitHub &rarr;
             </a>
@@ -195,19 +196,19 @@
           <dl class="dossier-list">
             <div class="dossier-row">
               <dt data-i18n="dossier.research">Research</dt>
-              <dd>Summer Vacation Research Scholar &mdash; Shift-worker sleep &amp; eating patterns (Prof. Maxine Bonham)</dd>
+              <dd data-i18n="dossier.research.val">Summer Vacation Research Scholar &mdash; Shift-worker sleep &amp; eating patterns (Prof. Maxine Bonham)</dd>
             </div>
             <div class="dossier-row">
               <dt data-i18n="dossier.institution">Institution</dt>
-              <dd>Monash University &middot; School of Clinical Sciences</dd>
+              <dd data-i18n="dossier.institution.val">Monash University &middot; School of Clinical Sciences</dd>
             </div>
             <div class="dossier-row">
               <dt data-i18n="dossier.governance">Governance</dt>
-              <dd>SEEC 2nd Year Rep &middot; MNDS Treasurer &middot; AIS Peer Mentor &middot; UMAC Ambassador</dd>
+              <dd data-i18n="dossier.governance.val">SEEC 2nd Year Rep &middot; MNDS Treasurer &middot; AIS Peer Mentor &middot; UMAC Ambassador</dd>
             </div>
             <div class="dossier-row">
               <dt data-i18n="dossier.languages">Languages</dt>
-              <dd>English &amp; Korean (Native / Bilingual &middot; KOTRA B2B Interpreter)</dd>
+              <dd data-i18n="dossier.languages.val">English &amp; Korean (Native / Bilingual &middot; KOTRA B2B Interpreter)</dd>
             </div>
           </dl>
         </aside>
@@ -216,19 +217,19 @@
       <div class="container">
         <div class="metrics-bar reveal" aria-label="Career summary">
           <div class="metric">
-            <span class="metric-value">Monash Scholar</span>
+            <span class="metric-value" data-i18n="metric.scholar.val">Monash Scholar</span>
             <span class="metric-label" data-i18n="metric.scholar">Summer Vacation Research Scholarship</span>
           </div>
           <div class="metric">
-            <span class="metric-value">3 Countries</span>
+            <span class="metric-value" data-i18n="metric.countries.val">3 Countries</span>
             <span class="metric-label" data-i18n="metric.countries">Work experience across AU, KR &amp; KH</span>
           </div>
           <div class="metric">
-            <span class="metric-value">EN / KO</span>
+            <span class="metric-value" data-i18n="metric.bilingual.val">EN / KO</span>
             <span class="metric-label" data-i18n="metric.bilingual">Bilingual &amp; KOTRA B2B Interpreter</span>
           </div>
           <div class="metric">
-            <span class="metric-value">4 Campus Roles</span>
+            <span class="metric-value" data-i18n="metric.roles.val">4 Campus Roles</span>
             <span class="metric-label" data-i18n="metric.roles">SEEC, MNDS Treasurer, AIS &amp; UMAC</span>
           </div>
         </div>
@@ -255,19 +256,19 @@
           <!-- Featured Flagship Role: Monash Research -->
           <article class="exp-entry exp-flagship reveal" data-category="research">
             <div class="exp-rail">
-              <span class="exp-period">Nov 2026 &ndash; Present</span>
-              <span class="exp-place">Melbourne, VIC</span>
-              <span class="exp-type-note">Research Scholarship</span>
+              <span class="exp-period" data-i18n="exp.monash.period">Nov 2026 &ndash; Present</span>
+              <span class="exp-place" data-i18n="exp.monash.place">Melbourne, VIC</span>
+              <span class="exp-type-note" data-i18n="exp.monash.type">Research Scholarship</span>
             </div>
 
             <div class="exp-body">
               <div class="exp-heading-block">
-                <span class="flagship-label">Research Scholarship</span>
-                <h3 class="exp-role">Summer Vacation Research Scholar</h3>
-                <p class="exp-org">Monash University &middot; Department of Nutrition, Dietetics and Food</p>
+                <span class="flagship-label" data-i18n="exp.monash.badge">Research Scholarship</span>
+                <h3 class="exp-role" data-i18n="exp.monash.role">Summer Vacation Research Scholar</h3>
+                <p class="exp-org" data-i18n="exp.monash.org">Monash University &middot; Department of Nutrition, Dietetics and Food</p>
               </div>
 
-              <p class="exp-desc">
+              <p class="exp-desc" data-i18n="exp.monash.desc">
                 Awarded a competitive <strong>Summer Vacation Research Scholarship</strong> within the School of Clinical
                 Sciences, contributing to nutrition and behavioural health research under the supervision of
                 <strong>Professor Maxine Bonham</strong>.
@@ -275,16 +276,16 @@
 
               <div class="research-specs">
                 <div class="spec-item">
-                  <span class="spec-key">Study Focus</span>
-                  <span class="spec-val">Sleep &amp; eating patterns in shift workers undergoing weight-loss intervention</span>
+                  <span class="spec-key" data-i18n="exp.monash.spec1.k">Study Focus</span>
+                  <span class="spec-val" data-i18n="exp.monash.spec1.v">Sleep &amp; eating patterns in shift workers undergoing weight-loss intervention</span>
                 </div>
                 <div class="spec-item">
-                  <span class="spec-key">Methodology</span>
-                  <span class="spec-val">Actigraphy datasets, sleep/activity diaries, and nutrition literature synthesis</span>
+                  <span class="spec-key" data-i18n="exp.monash.spec2.k">Methodology</span>
+                  <span class="spec-val" data-i18n="exp.monash.spec2.v">Actigraphy datasets, sleep/activity diaries, and nutrition literature synthesis</span>
                 </div>
               </div>
 
-              <div class="meta-tags">
+              <div class="meta-tags" data-i18n="exp.monash.tags">
                 <span>Nutrition Research</span>
                 <span>Actigraphy Data</span>
                 <span>Clinical Research</span>
@@ -296,26 +297,26 @@
           <!-- KOTRA -->
           <article class="exp-entry reveal" data-category="research">
             <div class="exp-rail">
-              <span class="exp-period">Nov 2026</span>
-              <span class="exp-place">Melbourne, VIC</span>
-              <span class="exp-type-note">Contract &middot; On-site</span>
+              <span class="exp-period" data-i18n="exp.kotra.period">Nov 2026</span>
+              <span class="exp-place" data-i18n="exp.kotra.place">Melbourne, VIC</span>
+              <span class="exp-type-note" data-i18n="exp.kotra.type">Contract &middot; On-site</span>
             </div>
 
             <div class="exp-body">
               <div class="exp-heading-block">
-                <h3 class="exp-role">B2B Business Interpreter</h3>
-                <p class="exp-org">KOTRA (Korea Trade-Investment Promotion Agency)</p>
+                <h3 class="exp-role" data-i18n="exp.kotra.role">B2B Business Interpreter</h3>
+                <p class="exp-org" data-i18n="exp.kotra.org">KOTRA (Korea Trade-Investment Promotion Agency)</p>
               </div>
 
-              <p class="exp-desc">
+              <p class="exp-desc" data-i18n="exp.kotra.desc">
                 Delivered consecutive Korean&ndash;English interpreting for commercial export consultations connecting
                 Korean manufacturers with Australian buyers.
               </p>
               <ul class="exp-bullets">
-                <li>Facilitated high-stakes negotiations covering product positioning, pricing, MOQ, Incoterms, import compliance, distribution channels, and follow-up agreements.</li>
-                <li>Authored official KOTRA consultation reports with precision, neutrality, and strict commercial confidentiality.</li>
+                <li data-i18n="exp.kotra.b1">Facilitated high-stakes negotiations covering product positioning, pricing, MOQ, Incoterms, import compliance, distribution channels, and follow-up agreements.</li>
+                <li data-i18n="exp.kotra.b2">Authored official KOTRA consultation reports with precision, neutrality, and strict commercial confidentiality.</li>
               </ul>
-              <div class="meta-tags">
+              <div class="meta-tags" data-i18n="exp.kotra.tags">
                 <span>Consecutive Interpreting</span>
                 <span>B2B Export</span>
                 <span>Korean &harr; English</span>
@@ -326,24 +327,24 @@
           <!-- Han Guuk Gwan -->
           <article class="exp-entry reveal" data-category="operations">
             <div class="exp-rail">
-              <span class="exp-period">Oct 2025 &ndash; Present</span>
-              <span class="exp-place">Melbourne, VIC</span>
-              <span class="exp-type-note">Part-time &middot; 2 roles</span>
+              <span class="exp-period" data-i18n="exp.hgg.period">Oct 2025 &ndash; Present</span>
+              <span class="exp-place" data-i18n="exp.hgg.place">Melbourne, VIC</span>
+              <span class="exp-type-note" data-i18n="exp.hgg.type">Part-time &middot; 2 roles</span>
             </div>
 
             <div class="exp-body">
               <div class="exp-heading-block">
-                <h3 class="exp-role">Han Guuk Gwan</h3>
-                <p class="exp-org">Promoted to Senior Team Member &amp; Trainer</p>
+                <h3 class="exp-role" data-i18n="exp.hgg.role">Han Guuk Gwan</h3>
+                <p class="exp-org" data-i18n="exp.hgg.org">Promoted to Senior Team Member &amp; Trainer</p>
               </div>
 
               <div class="progression-list">
                 <div class="progression-step">
                   <div class="progression-head">
-                    <h4>Senior Front of House Team Member &amp; Trainer</h4>
-                    <span class="progression-date">Aug 2026 &ndash; Present</span>
+                    <h4 data-i18n="exp.hgg.s1.role">Senior Front of House Team Member &amp; Trainer</h4>
+                    <span class="progression-date" data-i18n="exp.hgg.s1.date">Aug 2026 &ndash; Present</span>
                   </div>
-                  <p>
+                  <p data-i18n="exp.hgg.s1.desc">
                     Onboard and train new staff across service standards, POS workflows, menu knowledge, and floor operations.
                     Lead peak-service coordination between front-of-house and kitchen teams while resolving guest escalations.
                   </p>
@@ -351,10 +352,10 @@
 
                 <div class="progression-step">
                   <div class="progression-head">
-                    <h4>Front of House Team Member</h4>
-                    <span class="progression-date">Oct 2025 &ndash; Jul 2026</span>
+                    <h4 data-i18n="exp.hgg.s2.role">Front of House Team Member</h4>
+                    <span class="progression-date" data-i18n="exp.hgg.s2.date">Oct 2025 &ndash; Jul 2026</span>
                   </div>
-                  <p>
+                  <p data-i18n="exp.hgg.s2.desc">
                     Delivered attentive, high-volume dining service &mdash; managing table pacing, order accuracy, payments,
                     and real-time kitchen communication.
                   </p>
@@ -366,24 +367,24 @@
           <!-- The Ceylon -->
           <article class="exp-entry reveal" data-category="operations">
             <div class="exp-rail">
-              <span class="exp-period">Jun 2024 &ndash; Apr 2025</span>
-              <span class="exp-place">Incheon, South Korea</span>
-              <span class="exp-type-note">Progression &middot; 4 roles</span>
+              <span class="exp-period" data-i18n="exp.ceylon.period">Jun 2024 &ndash; Apr 2025</span>
+              <span class="exp-place" data-i18n="exp.ceylon.place">Incheon, South Korea</span>
+              <span class="exp-type-note" data-i18n="exp.ceylon.type">Progression &middot; 4 roles</span>
             </div>
 
             <div class="exp-body">
               <div class="exp-heading-block">
-                <h3 class="exp-role">더 실론 The Ceylon</h3>
-                <p class="exp-org">End-to-End Cafe Operations, Finance &amp; Team Management</p>
+                <h3 class="exp-role" data-i18n="exp.ceylon.role">더 실론 The Ceylon</h3>
+                <p class="exp-org" data-i18n="exp.ceylon.org">End-to-End Cafe Operations, Finance &amp; Team Management</p>
               </div>
 
               <div class="progression-list">
                 <div class="progression-step">
                   <div class="progression-head">
-                    <h4>Assistant Manager <span class="step-qualifier">(Contract &middot; Remote)</span></h4>
-                    <span class="progression-date">Feb 2025 &ndash; Apr 2025</span>
+                    <h4 data-i18n="exp.ceylon.s1.role">Assistant Manager <span class="step-qualifier">(Contract &middot; Remote)</span></h4>
+                    <span class="progression-date" data-i18n="exp.ceylon.s1.date">Feb 2025 &ndash; Apr 2025</span>
                   </div>
-                  <p>
+                  <p data-i18n="exp.ceylon.s1.desc">
                     Supported store continuity remotely from Australia, mentoring the incoming manager and team, overseeing
                     rostering and training standards, and liaising with overseas stakeholders.
                   </p>
@@ -391,10 +392,10 @@
 
                 <div class="progression-step">
                   <div class="progression-head">
-                    <h4>Manager <span class="step-qualifier">(Full-time)</span> &amp; Baker <span class="step-qualifier">(Part-time)</span></h4>
-                    <span class="progression-date">Aug 2024 &ndash; Feb 2025</span>
+                    <h4 data-i18n="exp.ceylon.s2.role">Manager <span class="step-qualifier">(Full-time)</span> &amp; Baker <span class="step-qualifier">(Part-time)</span></h4>
+                    <span class="progression-date" data-i18n="exp.ceylon.s2.date">Aug 2024 &ndash; Feb 2025</span>
                   </div>
-                  <p>
+                  <p data-i18n="exp.ceylon.s2.desc">
                     Directed daily operations, staffing, financial management, strategic planning, and in-house baking
                     (Sep 2024 &ndash; Feb 2025) to strengthen operational efficiency, revenue performance, and customer retention.
                   </p>
@@ -402,10 +403,10 @@
 
                 <div class="progression-step">
                   <div class="progression-head">
-                    <h4>Front of House <span class="step-qualifier">(Full-time)</span></h4>
-                    <span class="progression-date">Jun 2024 &ndash; Jul 2024</span>
+                    <h4 data-i18n="exp.ceylon.s3.role">Front of House <span class="step-qualifier">(Full-time)</span></h4>
+                    <span class="progression-date" data-i18n="exp.ceylon.s3.date">Jun 2024 &ndash; Jul 2024</span>
                   </div>
-                  <p>
+                  <p data-i18n="exp.ceylon.s3.desc">
                     Managed counter service, point-of-sale operations, kitchen coordination, and local social media marketing.
                   </p>
                 </div>
@@ -416,17 +417,17 @@
           <!-- Mission Cafe -->
           <article class="exp-entry reveal" data-category="operations">
             <div class="exp-rail">
-              <span class="exp-period">Jul 2023 &ndash; Oct 2023</span>
-              <span class="exp-place">Phnom Penh, Cambodia</span>
-              <span class="exp-type-note">Part-time &middot; On-site</span>
+              <span class="exp-period" data-i18n="exp.mission.period">Jul 2023 &ndash; Oct 2023</span>
+              <span class="exp-place" data-i18n="exp.mission.place">Phnom Penh, Cambodia</span>
+              <span class="exp-type-note" data-i18n="exp.mission.type">Part-time &middot; On-site</span>
             </div>
 
             <div class="exp-body">
               <div class="exp-heading-block">
-                <h3 class="exp-role">Food and Beverage Assistant</h3>
-                <p class="exp-org">Mission Cafe</p>
+                <h3 class="exp-role" data-i18n="exp.mission.role">Food and Beverage Assistant</h3>
+                <p class="exp-org" data-i18n="exp.mission.org">Mission Cafe</p>
               </div>
-              <p class="exp-desc">
+              <p class="exp-desc" data-i18n="exp.mission.desc">
                 Managed counter service, espresso and beverage preparation, dining hygiene standards, and high-volume
                 weekly lunch and catering operations.
               </p>
@@ -447,12 +448,12 @@
         <div class="editorial-grid-2">
           <article class="ruled-item reveal">
             <div class="ruled-meta">
-              <span class="ruled-tag">Academic Governance</span>
-              <span class="ruled-date">2025 &ndash; 2026</span>
+              <span class="ruled-tag" data-i18n="lead.1.tag">Academic Governance</span>
+              <span class="ruled-date" data-i18n="lead.1.date">2025 &ndash; 2026</span>
             </div>
-            <h3>Student Representative &mdash; SEEC</h3>
-            <p class="ruled-org">Student Experience &amp; Engagement Committee &middot; Monash Nutrition Science</p>
-            <p>
+            <h3 data-i18n="lead.1.role">Student Representative &mdash; SEEC</h3>
+            <p class="ruled-org" data-i18n="lead.1.org">Student Experience &amp; Engagement Committee &middot; Monash Nutrition Science</p>
+            <p data-i18n="lead.1.desc">
               Elected consecutively as First-Year (2025) and Second-Year (2026) Student Representative, synthesising
               cohort feedback and advising academic staff on curriculum quality and student experience.
             </p>
@@ -460,12 +461,12 @@
 
           <article class="ruled-item reveal">
             <div class="ruled-meta">
-              <span class="ruled-tag">Financial Stewardship</span>
-              <span class="ruled-date">Nov 2025 &ndash; Oct 2026</span>
+              <span class="ruled-tag" data-i18n="lead.2.tag">Financial Stewardship</span>
+              <span class="ruled-date" data-i18n="lead.2.date">Nov 2025 &ndash; Oct 2026</span>
             </div>
-            <h3>Treasurer</h3>
-            <p class="ruled-org">Monash Nutrition and Dietetics Society (MNDS)</p>
-            <p>
+            <h3 data-i18n="lead.2.role">Treasurer</h3>
+            <p class="ruled-org" data-i18n="lead.2.org">Monash Nutrition and Dietetics Society (MNDS)</p>
+            <p data-i18n="lead.2.desc">
               Oversees annual society budgets, Club &amp; Society grant acquittals, financial reporting, and fundraising
               initiatives including the <em>Celebrating Diversity in Nutrition Conference</em> bake sale.
             </p>
@@ -473,12 +474,12 @@
 
           <article class="ruled-item reveal">
             <div class="ruled-meta">
-              <span class="ruled-tag">Student Mentorship</span>
-              <span class="ruled-date">Semester 1, 2026</span>
+              <span class="ruled-tag" data-i18n="lead.3.tag">Student Mentorship</span>
+              <span class="ruled-date" data-i18n="lead.3.date">Semester 1, 2026</span>
             </div>
-            <h3>Peer Mentor &mdash; Jump-start</h3>
-            <p class="ruled-org">Access, Inclusion and Success (AIS) &middot; Monash University</p>
-            <p>
+            <h3 data-i18n="lead.3.role">Peer Mentor &mdash; Jump-start</h3>
+            <p class="ruled-org" data-i18n="lead.3.org">Access, Inclusion and Success (AIS) &middot; Monash University</p>
+            <p data-i18n="lead.3.desc">
               Guided a cohort of 20 incoming undergraduates during Monash Jump-start on Clayton campus, leading
               Orientation Preparation workshops and ongoing first-semester transition support.
             </p>
@@ -486,12 +487,12 @@
 
           <article class="ruled-item reveal">
             <div class="ruled-meta">
-              <span class="ruled-tag">University Representation</span>
-              <span class="ruled-date">Jul 2025 &ndash; Present</span>
+              <span class="ruled-tag" data-i18n="lead.4.tag">University Representation</span>
+              <span class="ruled-date" data-i18n="lead.4.date">Jul 2025 &ndash; Present</span>
             </div>
-            <h3>International Student Ambassador</h3>
-            <p class="ruled-org">University Marketing &amp; Communications (UMAC) &middot; Monash University</p>
-            <p>
+            <h3 data-i18n="lead.4.role">International Student Ambassador</h3>
+            <p class="ruled-org" data-i18n="lead.4.org">University Marketing &amp; Communications (UMAC) &middot; Monash University</p>
+            <p data-i18n="lead.4.desc">
               Represents Monash&rsquo;s international student body at Open Day, campus tours, webinars, live panels,
               and prospective-student communications.
             </p>
@@ -511,20 +512,20 @@
         <div class="projects-grid">
           <article class="project-card reveal">
             <div class="project-header">
-              <span class="project-date">Jul 2026 &ndash; Sep 2026</span>
-              <span class="project-assoc">Monash University</span>
+              <span class="project-date" data-i18n="proj.1.date">Jul 2026 &ndash; Sep 2026</span>
+              <span class="project-assoc" data-i18n="proj.1.assoc">Monash University</span>
             </div>
-            <h3>MNDS &times; MSA InstaCook Program</h3>
-            <p>
+            <h3 data-i18n="proj.1.title">MNDS &times; MSA InstaCook Program</h3>
+            <p data-i18n="proj.1.desc">
               Co-led the design and delivery of a practical student cooking class in partnership between the
               <strong>Monash Nutrition and Dietetics Society (MNDS)</strong> and
               <strong>MSA Leadership &amp; Volunteering</strong>.
             </p>
             <ul class="project-points">
-              <li>Developed accessible, budget-conscious recipes: <em>Honey Soy Tofu with Rice</em> and <em>Peanut Butter Crunch Bars</em>.</li>
-              <li>Directed end-to-end logistics, ingredient sourcing, food safety protocols, volunteer teams, and live facilitation across a 3-month cycle.</li>
+              <li data-i18n="proj.1.p1">Developed accessible, budget-conscious recipes: <em>Honey Soy Tofu with Rice</em> and <em>Peanut Butter Crunch Bars</em>.</li>
+              <li data-i18n="proj.1.p2">Directed end-to-end logistics, ingredient sourcing, food safety protocols, volunteer teams, and live facilitation across a 3-month cycle.</li>
             </ul>
-            <div class="meta-tags">
+            <div class="meta-tags" data-i18n="proj.1.tags">
               <span>Nutrition Education</span>
               <span>Food Literacy</span>
               <span>Event Operations</span>
@@ -533,27 +534,28 @@
 
           <article class="project-card reveal">
             <div class="project-header">
-              <span class="project-date">2025 &ndash; Present</span>
-              <span class="project-assoc">Web Application</span>
+              <span class="project-date" data-i18n="proj.2.date">2025 &ndash; Present</span>
+              <span class="project-assoc" data-i18n="proj.2.assoc">Web Application</span>
             </div>
-            <h3>Nutrificient &mdash; Nutrition Services Platform</h3>
-            <p>
+            <h3 data-i18n="proj.2.title">Nutrificient &mdash; Nutrition Services Platform</h3>
+            <p data-i18n="proj.2.desc">
               Designed and built a multi-page nutrition consulting and services web application with
               <strong>React 19</strong> and <strong>React Router</strong>, deployed on Cloudflare Pages.
             </p>
             <ul class="project-points">
-              <li>Architected dedicated routes for Services, Consulting, Blog, About, and Contact workflows.</li>
-              <li>Crafted a clean, responsive frontend focused on clear nutrition service presentation and accessibility.</li>
+              <li data-i18n="proj.2.p1">Architected dedicated routes for Services, Consulting, Blog, About, and Contact workflows.</li>
+              <li data-i18n="proj.2.p2">Crafted a clean, responsive frontend focused on clear nutrition service presentation and accessibility.</li>
             </ul>
             <a
               href="https://nutrificient.pages.dev/services"
               target="_blank"
               rel="noopener noreferrer"
               class="project-link"
+              data-i18n="proj.2.link"
             >
               Visit live application &rarr;
             </a>
-            <div class="meta-tags">
+            <div class="meta-tags" data-i18n="proj.2.tags">
               <span>React 19</span>
               <span>Web Development</span>
               <span>Nutrition Consulting</span>
@@ -562,19 +564,19 @@
 
           <article class="project-card reveal">
             <div class="project-header">
-              <span class="project-date">Sep 2023 &ndash; Nov 2023</span>
-              <span class="project-assoc">International Baccalaureate</span>
+              <span class="project-date" data-i18n="proj.3.date">Sep 2023 &ndash; Nov 2023</span>
+              <span class="project-assoc" data-i18n="proj.3.assoc">International Baccalaureate</span>
             </div>
-            <h3>Grace English Beginner Program</h3>
-            <p>
+            <h3 data-i18n="proj.3.title">Grace English Beginner Program</h3>
+            <p data-i18n="proj.3.desc">
               Spearheaded a structured English curriculum for elementary students at
               <strong>Grace Mission International School</strong> in Phnom Penh, Cambodia.
             </p>
             <ul class="project-points">
-              <li>Coordinated a collaborative teaching team alongside school administrators to establish measurable learning outcomes.</li>
-              <li>Implemented ongoing assessments and adapted lesson plans based on student progression.</li>
+              <li data-i18n="proj.3.p1">Coordinated a collaborative teaching team alongside school administrators to establish measurable learning outcomes.</li>
+              <li data-i18n="proj.3.p2">Implemented ongoing assessments and adapted lesson plans based on student progression.</li>
             </ul>
-            <div class="meta-tags">
+            <div class="meta-tags" data-i18n="proj.3.tags">
               <span>Curriculum Design</span>
               <span>Project Management</span>
               <span>Team Leadership</span>
@@ -594,17 +596,17 @@
 
         <div class="about-grid">
           <div class="about-narrative reveal">
-            <p>
+            <p data-i18n="about.p1">
               I am a second-year <strong>Bachelor of Nutrition Science</strong> student in the School of Clinical Sciences at
               Monash University. Awarded a <strong>Department of Nutrition, Dietetics and Food Summer Vacation Research Scholarship</strong>,
               my current research examines sleeping and eating patterns among shift workers participating in a weight-loss intervention.
             </p>
-            <p>
+            <p data-i18n="about.p2">
               Beyond clinical research, I focus on translating nutrition evidence into practical, budget-friendly habits
               &mdash; from co-leading student cooking workshops with MNDS &amp; MSA to mentoring first-year undergraduates
               and representing my cohort on the Student Experience &amp; Engagement Committee (SEEC).
             </p>
-            <p>
+            <p data-i18n="about.p3">
               Having worked across hospitality operations in Australia, South Korea, and Cambodia &mdash; alongside bilingual
               Korean&ndash;English B2B interpreting for KOTRA &mdash; I bring calm execution, financial accountability, and
               cross-cultural clarity to research and leadership teams.
@@ -613,16 +615,16 @@
 
           <div class="focus-list reveal">
             <div class="focus-item">
-              <h3>Nutrition &amp; Health Research</h3>
-              <p>Sleep and activity diaries, actigraphy data workflows, dietary &amp; lifestyle patterns, and evidence synthesis.</p>
+              <h3 data-i18n="focus.1.title">Nutrition &amp; Health Research</h3>
+              <p data-i18n="focus.1.desc">Sleep and activity diaries, actigraphy data workflows, dietary &amp; lifestyle patterns, and evidence synthesis.</p>
             </div>
             <div class="focus-item">
-              <h3>Food Literacy &amp; Public Engagement</h3>
-              <p>Accessible culinary workshops, budget-conscious student nutrition, and campus health initiatives.</p>
+              <h3 data-i18n="focus.2.title">Food Literacy &amp; Public Engagement</h3>
+              <p data-i18n="focus.2.desc">Accessible culinary workshops, budget-conscious student nutrition, and campus health initiatives.</p>
             </div>
             <div class="focus-item">
-              <h3>Operations, Finance &amp; Bilingual Liaison</h3>
-              <p>Society treasury and grant acquittals, end-to-end hospitality management, and Korean&ndash;English B2B interpreting.</p>
+              <h3 data-i18n="focus.3.title">Operations, Finance &amp; Bilingual Liaison</h3>
+              <p data-i18n="focus.3.desc">Society treasury and grant acquittals, end-to-end hospitality management, and Korean&ndash;English B2B interpreting.</p>
             </div>
           </div>
         </div>
@@ -630,7 +632,7 @@
         <div class="capabilities-band reveal">
           <div class="capabilities-col">
             <h3 class="col-heading" data-i18n="cap.skills">Core Competencies</h3>
-            <p class="capabilities-inline">
+            <p class="capabilities-inline" data-i18n="cap.skills.list">
               Nutrition Research &middot; Evidence-Based Practice &middot; Actigraphy &amp; Literature Synthesis &middot;
               Nutrition Education &middot; Financial Analysis &amp; Budgeting &middot; Microsoft Excel &middot;
               Project Management &middot; Hospitality Operations &middot; Team Training &middot; Consecutive Interpreting (EN/KO)
@@ -641,12 +643,12 @@
             <h3 class="col-heading" data-i18n="cap.languages">Languages</h3>
             <div class="lang-ledger">
               <div class="lang-row">
-                <strong>English</strong>
-                <span>Native / Bilingual</span>
+                <strong data-i18n="cap.lang.en">English</strong>
+                <span data-i18n="cap.lang.en.level">Native / Bilingual</span>
               </div>
               <div class="lang-row">
-                <strong>Korean (한국어)</strong>
-                <span>Native / Bilingual</span>
+                <strong data-i18n="cap.lang.ko">Korean (한국어)</strong>
+                <span data-i18n="cap.lang.ko.level">Native / Bilingual</span>
               </div>
             </div>
           </div>
@@ -664,44 +666,44 @@
 
         <div class="edu-cert-grid">
           <div class="edu-col reveal">
-            <h3 class="col-heading">Academic Degrees</h3>
+            <h3 class="col-heading" data-i18n="edu.col.degrees">Academic Degrees</h3>
 
             <article class="ruled-row">
               <div class="ruled-row-top">
-                <h4>Monash University</h4>
-                <span class="edu-date">Feb 2025 &ndash; Dec 2027</span>
+                <h4 data-i18n="edu.1.school">Monash University</h4>
+                <span class="edu-date" data-i18n="edu.1.date">Feb 2025 &ndash; Dec 2027</span>
               </div>
-              <p class="edu-degree">Bachelor of Nutrition Science</p>
-              <p class="edu-detail">School of Clinical Sciences &middot; Department of Nutrition, Dietetics and Food</p>
+              <p class="edu-degree" data-i18n="edu.1.degree">Bachelor of Nutrition Science</p>
+              <p class="edu-detail" data-i18n="edu.1.detail">School of Clinical Sciences &middot; Department of Nutrition, Dietetics and Food</p>
             </article>
 
             <article class="ruled-row">
               <div class="ruled-row-top">
-                <h4>International Baccalaureate (IB)</h4>
-                <span class="edu-date">Aug 2022 &ndash; Jun 2024</span>
+                <h4 data-i18n="edu.2.school">International Baccalaureate (IB)</h4>
+                <span class="edu-date" data-i18n="edu.2.date">Aug 2022 &ndash; Jun 2024</span>
               </div>
-              <p class="edu-degree">Bilingual Diploma</p>
-              <p class="edu-detail">Completed bilingual diploma alongside community education leadership in Cambodia.</p>
+              <p class="edu-degree" data-i18n="edu.2.degree">Bilingual Diploma</p>
+              <p class="edu-detail" data-i18n="edu.2.detail">Completed bilingual diploma alongside community education leadership in Cambodia.</p>
             </article>
           </div>
 
           <div class="cert-col reveal">
-            <h3 class="col-heading">Selected Certifications</h3>
+            <h3 class="col-heading" data-i18n="edu.col.certs">Selected Certifications</h3>
 
             <article class="ruled-row cert-row">
               <div>
-                <h4>Corporate Finance Foundations</h4>
-                <p class="cert-issuer">Corporate Finance Institute&reg; (CFI) &middot; Microsoft Excel</p>
+                <h4 data-i18n="cert.1.title">Corporate Finance Foundations</h4>
+                <p class="cert-issuer" data-i18n="cert.1.issuer">Corporate Finance Institute&reg; (CFI) &middot; Microsoft Excel</p>
               </div>
-              <span class="edu-date">Dec 2025</span>
+              <span class="edu-date" data-i18n="cert.1.date">Dec 2025</span>
             </article>
 
             <article class="ruled-row cert-row">
               <div>
-                <h4>Career Essentials in Generative AI</h4>
-                <p class="cert-issuer">Microsoft</p>
+                <h4 data-i18n="cert.2.title">Career Essentials in Generative AI</h4>
+                <p class="cert-issuer" data-i18n="cert.2.issuer">Microsoft</p>
               </div>
-              <span class="edu-date">Dec 2025</span>
+              <span class="edu-date" data-i18n="cert.2.date">Dec 2025</span>
             </article>
 
             <a
@@ -709,6 +711,7 @@
               target="_blank"
               rel="noopener noreferrer"
               class="inline-link cert-more"
+              data-i18n="cert.more"
             >
               View all 7 licenses &amp; certifications on LinkedIn &rarr;
             </a>
@@ -732,10 +735,10 @@
             rel="noopener noreferrer"
             class="highlight-item reveal"
           >
-            <span class="highlight-tag">Cooking Workshop</span>
-            <h3>MNDS &times; MSA Student Cooking Class</h3>
-            <p>Co-hosted a practical cooking evening making Honey Soy Tofu with Rice and Peanut Butter Crunch Bars with fellow students.</p>
-            <span class="highlight-cta">Read on LinkedIn &rarr;</span>
+            <span class="highlight-tag" data-i18n="high.1.tag">Cooking Workshop</span>
+            <h3 data-i18n="high.1.title">MNDS &times; MSA Student Cooking Class</h3>
+            <p data-i18n="high.1.desc">Co-hosted a practical cooking evening making Honey Soy Tofu with Rice and Peanut Butter Crunch Bars with fellow students.</p>
+            <span class="highlight-cta" data-i18n="high.1.cta">Read on LinkedIn &rarr;</span>
           </a>
 
           <a
@@ -744,10 +747,10 @@
             rel="noopener noreferrer"
             class="highlight-item reveal"
           >
-            <span class="highlight-tag">Volunteering</span>
-            <h3>Monash University Open Day</h3>
-            <p>Volunteered alongside Department of Nutrition, Dietetics and Food staff to welcome prospective students and families.</p>
-            <span class="highlight-cta">Read on LinkedIn &rarr;</span>
+            <span class="highlight-tag" data-i18n="high.2.tag">Volunteering</span>
+            <h3 data-i18n="high.2.title">Monash University Open Day</h3>
+            <p data-i18n="high.2.desc">Volunteered alongside Department of Nutrition, Dietetics and Food staff to welcome prospective students and families.</p>
+            <span class="highlight-cta" data-i18n="high.2.cta">Read on LinkedIn &rarr;</span>
           </a>
 
           <a
@@ -756,10 +759,10 @@
             rel="noopener noreferrer"
             class="highlight-item reveal"
           >
-            <span class="highlight-tag">Conference &amp; Fundraising</span>
-            <h3>Celebrating Diversity in Nutrition Conference</h3>
-            <p>Organised a collaborative MNDS bake sale fundraiser supported by the Monash Nutrition and Dietetics Department.</p>
-            <span class="highlight-cta">Read on LinkedIn &rarr;</span>
+            <span class="highlight-tag" data-i18n="high.3.tag">Conference &amp; Fundraising</span>
+            <h3 data-i18n="high.3.title">Celebrating Diversity in Nutrition Conference</h3>
+            <p data-i18n="high.3.desc">Organised a collaborative MNDS bake sale fundraiser supported by the Monash Nutrition and Dietetics Department.</p>
+            <span class="highlight-cta" data-i18n="high.3.cta">Read on LinkedIn &rarr;</span>
           </a>
         </div>
       </div>
@@ -804,15 +807,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Giryeong (Daniel) Park &middot; Melbourne, Australia</p>
+      <p>&copy; <span id="year">2026</span> <span data-i18n="footer.copy">Giryeong (Daniel) Park &middot; Melbourne, Australia</span></p>
       <div class="footer-links">
         <a href="https://www.linkedin.com/in/giryeongpark/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/giryeong1234" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="#top">Back to top &uarr;</a>
+        <a href="#top" data-i18n="footer.top">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <script src="./script.js?v=5"></script>
+  <script src="./script.js?v=6"></script>
 </body>
 </html>
