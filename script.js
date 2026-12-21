@@ -175,7 +175,7 @@
     "dossier.eyebrow": "핵심 프로필",
     "dossier.term": "2025 &ndash; 2027 (예정)",
     "dossier.research": "연구",
-    "dossier.research.val": "하계 연구 장학생 (80시간+ 완료) — 교대근무자 수면·식습관 패턴 연구 (Maxine Bonham 교수 · Yi Ning)",
+    "dossier.research.val": "하계 연구 장학생 (80시간+ 완료) — 교대근무자 수면·식습관 패턴 연구 (Maxine Bonham 교수 지도)",
     "dossier.institution": "소속",
     "dossier.institution.val": "모나쉬 대학교 · 임상의학부 (School of Clinical Sciences)",
     "dossier.governance": "교내 활동",
@@ -205,7 +205,7 @@
     "exp.monash.role": "하계 연구 장학생 (Summer Vacation Research Scholar)",
     "exp.monash.org": "모나쉬 대학교 · 영양·식이·식품학과 (Department of Nutrition, Dietetics and Food)",
     "exp.monash.desc":
-      "모나쉬 대학교 임상의학부 <strong>하계 연구 장학금(80시간+ 완료)</strong> 수행 · <strong>Maxine Bonham 교수</strong> 및 <strong>Yi Ning</strong> 연구팀과 체중 감량 중재 참여 교대근무자의 수면·식습관 패턴 분석.",
+      "모나쉬 대학교 임상의학부 <strong>하계 연구 장학금(80시간+ 완료)</strong> 수행 · <strong>Maxine Bonham 교수</strong> 지도 아래 체중 감량 중재 참여 교대근무자의 수면·식습관 패턴 분석.",
     "exp.monash.spec1.k": "연구 주제",
     "exp.monash.spec1.v": "체중 감량 중재 참여 교대근무자의 수면·식습관 패턴 분석",
     "exp.monash.spec2.k": "연구 방법 및 도구",
