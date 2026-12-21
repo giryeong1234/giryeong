@@ -175,7 +175,7 @@
     "dossier.eyebrow": "핵심 프로필",
     "dossier.term": "2025 &ndash; 2027 (예정)",
     "dossier.research": "연구",
-    "dossier.research.val": "하계 연구 장학생 — 교대근무자 수면·식습관 패턴 연구 (Maxine Bonham 교수 지도)",
+    "dossier.research.val": "하계 연구 장학생 (80시간+ 완료) — 교대근무자 수면·식습관 패턴 연구 (Maxine Bonham 교수 · Yi Ning)",
     "dossier.institution": "소속",
     "dossier.institution.val": "모나쉬 대학교 · 임상의학부 (School of Clinical Sciences)",
     "dossier.governance": "교내 활동",
@@ -198,20 +198,23 @@
     "exp.filter.research": "연구 &amp; 통역",
     "exp.filter.ops": "F&amp;B &amp; 운영",
 
-    "exp.monash.period": "2026.11 &ndash; 현재",
+    "exp.monash.period": "2026년 11월 &ndash; 12월 · 80시간+",
     "exp.monash.place": "호주 멜버른",
-    "exp.monash.type": "연구 장학 프로그램",
-    "exp.monash.badge": "연구 장학 선발",
+    "exp.monash.type": "연구 장학 프로그램 · 완료",
+    "exp.monash.badge": "연구 장학 완료",
     "exp.monash.role": "하계 연구 장학생 (Summer Vacation Research Scholar)",
     "exp.monash.org": "모나쉬 대학교 · 영양·식이·식품학과 (Department of Nutrition, Dietetics and Food)",
     "exp.monash.desc":
-      "모나쉬 대학교 임상의학부 <strong>하계 연구 장학금(Summer Vacation Research Scholarship)</strong> 선발 · <strong>Maxine Bonham 교수</strong> 지도 아래 영양·건강 행동 연구 수행 중.",
+      "모나쉬 대학교 임상의학부 <strong>하계 연구 장학금(80시간+ 완료)</strong> 수행 · <strong>Maxine Bonham 교수</strong> 및 <strong>Yi Ning</strong> 연구팀과 체중 감량 중재 참여 교대근무자의 수면·식습관 패턴 분석.",
     "exp.monash.spec1.k": "연구 주제",
     "exp.monash.spec1.v": "체중 감량 중재 참여 교대근무자의 수면·식습관 패턴 분석",
-    "exp.monash.spec2.k": "연구 방법",
-    "exp.monash.spec2.v": "액티그래피(Actigraphy) 데이터셋 및 수면·활동 일지 검토, 관련 영양학 문헌 고찰",
+    "exp.monash.spec2.k": "연구 방법 및 도구",
+    "exp.monash.spec2.v": "액티그래피 데이터 · 수면·활동 일지 · FoodWorks 식단 코딩 · Excel 워크플로우 · 문헌 고찰",
+    "exp.monash.b1": "액티그래피 데이터 및 수면·활동 일지 분석",
+    "exp.monash.b2": "FoodWorks 식단 입력 및 코딩 가정(assumptions) 검토·정리",
+    "exp.monash.b3": "Excel 데이터 워크플로우 및 영양학 문헌 고찰 수행",
     "exp.monash.tags":
-      "<span>영양학 연구</span><span>액티그래피 데이터</span><span>임상 연구</span><span>문헌 고찰</span>",
+      "<span>영양학 연구</span><span>FoodWorks</span><span>액티그래피 데이터</span><span>Excel 워크플로우</span><span>문헌 고찰</span>",
 
     "exp.kotra.period": "2026.11",
     "exp.kotra.place": "호주 멜버른",
@@ -338,14 +341,14 @@
     "about.eyebrow": "소개 및 전문 분야",
     "about.title": "임상 영양학의 근거를 일상의 식생활과 조직 운영으로.",
     "about.p1":
-      "모나쉬 대학교 임상의학부 <strong>영양학 학사</strong> 2학년으로, 학과 <strong>하계 연구 장학금</strong>을 통해 체중 감량 중재에 참여하는 교대근무자의 수면·식습관 데이터를 분석하고 있습니다.",
+      "모나쉬 대학교 임상의학부 <strong>영양학 학사</strong> 2학년으로, 학과 <strong>하계 연구 장학 프로그램(80시간+)</strong>을 수료하며 교대근무자의 수면·식습관과 FoodWorks 기반 식단 데이터를 분석한 경험을 보유하고 있습니다.",
     "about.p2":
       "연구실 밖에서는 학생 쿠킹 워크숍 공동 운영, 신입생 온보딩 멘토링, 학부 위원회(SEEC) 대표 활동 등 영양학 지식을 실질적인 커뮤니티 변화로 연결하는 일에 집중합니다.",
     "about.p3":
       "호주·한국·캄보디아 F&amp;B 매장 운영과 KOTRA B2B 통역으로 다져진 현장 실행력, 예산 관리, 그리고 이중언어 소통 역량을 연구와 조직 운영 전반에 적용하고 있습니다.",
 
     "focus.1.title": "영양 및 건강 연구",
-    "focus.1.desc": "수면·활동 일지 및 액티그래피 데이터 워크플로우, 식이·생활습관 패턴 분석, 근거 문헌 고찰.",
+    "focus.1.desc": "액티그래피 데이터 및 수면·활동 일지 분석, FoodWorks 식단 코딩, Excel 워크플로우, 근거 문헌 고찰.",
     "focus.2.title": "식생활 문해력 및 커뮤니티 교육",
     "focus.2.desc": "실용 쿠킹 워크숍 기획, 합리적 예산 기반 학생 영양 교육, 캠퍼스 건강 증진 활동.",
     "focus.3.title": "운영·재무 관리 및 이중언어 소통",
@@ -353,7 +356,7 @@
 
     "cap.skills": "핵심 역량",
     "cap.skills.list":
-      "영양학 연구 &middot; 근거 기반 실무 &middot; 액티그래피·문헌 고찰 &middot; 영양 교육 &middot; 재무 분석·예산 관리 &middot; Microsoft Excel &middot; 프로젝트 관리 &middot; F&amp;B 운영 &middot; 직원 교육 &middot; 한·영 순차통역",
+      "영양학 연구 &middot; 근거 기반 실무 &middot; FoodWorks &middot; 액티그래피·문헌 고찰 &middot; 영양 교육 &middot; 재무 분석·예산 관리 &middot; Microsoft Excel &middot; 프로젝트 관리 &middot; F&amp;B 운영 &middot; 직원 교육 &middot; 한·영 순차통역",
     "cap.languages": "구사 언어",
     "cap.lang.en": "영어 (English)",
     "cap.lang.en.level": "원어민 / 이중언어",
