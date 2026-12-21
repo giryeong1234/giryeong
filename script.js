@@ -368,6 +368,7 @@
     "edu.1.date": "2025년 2월 &ndash; 2027년 12월",
     "edu.1.degree": "영양학 학사 (Bachelor of Nutrition Science)",
     "edu.1.detail": "임상의학부 (School of Clinical Sciences) · 영양·식이·식품학과",
+    "edu.1.grade": "성적: 최우등 평균 (WAM 80+ · 한국 기준 평균 A+)",
 
     "edu.2.school": "국제 바칼로레아 (IB)",
     "edu.2.date": "2022년 8월 &ndash; 2024년 6월",
